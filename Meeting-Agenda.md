@@ -41,13 +41,23 @@ available and how useful it is?
 ================
 (D1)
 
-Personal: Nguyen Hoai Kien Trung
+*Personal:* Nguyen Hoai Kien Trung
 
-Target Date: 7/4/2020
+*Target Date:* 7/4/2020
 
-Outcomes: To create a team trello board.
+*Outcomes:* To create a team trello board.
+(D1)
 
----> Nguyen Hoai Kien Trung created Trello board and invite every team member
+*Personal:* Nguyen Hoai Kien Trung
 
----> Eamon created a Toggl
+*Target Date:* 7/4/2020
 
+*Outcomes:* To create a team Trello board.
+
+*(D2)*
+
+*Personal:* Eamon Kearney
+
+*Target Date:* 7/4/2020
+
+*Outcomes:* To create a team Toggl board.
