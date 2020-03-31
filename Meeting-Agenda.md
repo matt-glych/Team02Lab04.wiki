@@ -43,7 +43,7 @@ available and how useful it is?
 
 Personal: Nguyen Hoai Kien Trung
 
-Target Date: 4/7/2020
+Target Date: 7/4/2020
 
 Outcomes: To create a team trello board.
 
