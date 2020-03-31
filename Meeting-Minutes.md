@@ -6,7 +6,7 @@ Location: Online
 
 Attendant: Matt Smith, Billy Spencer,Eamon Kearney, Nguyen Hoai Kien trung
 
-**Decisions Needed**
+**Decisions**
 ================
 (D1) Which team member will create Trello board and invite other
 team members?
