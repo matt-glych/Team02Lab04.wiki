@@ -40,9 +40,14 @@ available and how useful it is?
 **Actions**
 ================
 (D1)
+
 Personal: Nguyen Hoai Kien Trung
+
 Target Date: 4/7/2020
+
 Outcomes: To create a team trello board.
+
 ---> Nguyen Hoai Kien Trung created Trello board and invite every team member
+
 ---> Eamon created a Toggl
 
