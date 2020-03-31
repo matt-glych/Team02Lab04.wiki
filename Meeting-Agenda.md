@@ -39,25 +39,18 @@ available and how useful it is?
 
 **Actions**
 ================
-(D1)
+**(D1)**
 
-*Personal:* Nguyen Hoai Kien Trung
+**Personal:** Nguyen Hoai Kien Trung
 
-*Target Date:* 7/4/2020
+**Target Date:** 7/4/2020
 
-*Outcomes:* To create a team trello board.
-(D1)
+**Outcomes:** To create a team Trello board.
 
-*Personal:* Nguyen Hoai Kien Trung
+**(D2)**
 
-*Target Date:* 7/4/2020
+**Personal:** Eamon Kearney
 
-*Outcomes:* To create a team Trello board.
+**Target Date:** 7/4/2020
 
-*(D2)*
-
-*Personal:* Eamon Kearney
-
-*Target Date:* 7/4/2020
-
-*Outcomes:* To create a team Toggl board.
+**Outcomes:** To create a team Toggl board.
