@@ -54,3 +54,18 @@ available and how useful it is?
 **Target Date:** 7/4/2020
 
 **Outcomes:** To create a team Toggl board.
+
+
+
+**(D7)**
+
+**Personal:** Nguyen Hoai Kien Trung
+
+**Target Date:** 7/4/2020
+
+**Outcomes:** identify obvious TODO, BUG or FIXME comments.
+
+
+
+
+
