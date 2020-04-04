@@ -72,7 +72,7 @@ Direction.vb	                     Enum (list) of different ship orientations, di
 ISeaGrid.vb	                     The interface of a Grid. Allows players to see and attack the opponents grid
 Player.vb	                     Holds the player data such as score, shots, hits and misses and the player’s grid and can also see the enemy grid.  This script also handles shooting.
 ResultOfAttack.vb	             Enum (list) of different results of an attack
-SeaGrid.vb	The grid on which the ships are deployed. Used with SeaGridAdapter to mask position of ships.
+SeaGrid.vb	                     The grid on which the ships are deployed. Used with SeaGridAdapter to mask position of ships.
 SeaGridAdapter.vb	             Allows for the change in sea grid view. Allows for changes the grid view,(eg. Hides ships) per player turn.
 Ship.vb	                             Holds details about Ship objects including deployment and destroyed statuses, location shipname sizem number of hits taken. Can add, remove tiles.
 ShipName.vb	                     Enum (list) of all ships in the game
