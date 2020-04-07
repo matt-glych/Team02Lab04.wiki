@@ -11,6 +11,8 @@ A usefulness rating, U(1-5), will be used to prioritize and notate the usefulnes
 
 After our conversion to C# our team will need to look at also converting the documentation/comments to C#, as well as even creating our own documentation file for battleships similarly breaking down each function and code block into understandable and future proof documentation.
 
+We may also want to look at documenting and annotating the SwinGame library as to fully understand its functionality and how it applies to 'Battleships'. Most likely this will done post conversion and will be performed on the C# version of SwinGame.
+
 # ‘src’ Files:
 
 ## Readme.md
