@@ -1,5 +1,5 @@
 # Documentation
-Before each function there tends to be a <summary>, <remarks> and <returns> tag in .vs (‘’’) comments notating the intention of the subsequent code.
+Before each function there tends to be a < summary >, < remarks > and < returns > tag in .vs (‘’’) comments notating the intention of the subsequent code.
 
  The documentation is lightly detailed but covers each function with a small explanation of the intended use of the code block/function being detailed.
 
