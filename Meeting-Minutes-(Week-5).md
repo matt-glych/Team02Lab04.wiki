@@ -1,5 +1,7 @@
 Date/Location: 07-04-2020, SLACK
+
 Attendees: [Matt, Billy, Eamon, Trung]
+
 Date/Location 14:30 on SLACK
 
 Decisions
